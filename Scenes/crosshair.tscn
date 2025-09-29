@@ -1,0 +1,15 @@
+[gd_scene load_steps=2 format=3 uid="uid://crbbmxydltxvy"]
+
+[ext_resource type="Script" uid="uid://cwtv4mved5ah8" path="res://Scripts/draw_crosshair.gd" id="1_yta86"]
+
+[node name="Crosshair" type="Node2D"]
+rotation = 0.0226893
+script = ExtResource("1_yta86")
+crosshair = true
+square = true
+circle = true
+dot = true
+TRANSITION_SPEED = 10.0
+run_anims = false
+CROSS_RADIUS = 200.0
+CROSS_LINE_MULT = Array[float]([1.6845, 3.7035, -4.1965])
